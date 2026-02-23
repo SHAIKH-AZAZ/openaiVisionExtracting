@@ -1,7 +1,7 @@
 import base64
 import requests
 import re
-from config import OPENAI_API_KEY
+from config import OPENAI_API_KEY, OPENAI_VISION_MODEL
 
 
 def encode_image(image_path):
@@ -25,7 +25,7 @@ def extract_from_image(image_path, prompt):
     }
 
     payload = {
-        "model": "gpt-5-nano-2025-08-07",
+        "model": OPENAI_VISION_MODEL,
         "messages": [
             {
                 "role": "user",

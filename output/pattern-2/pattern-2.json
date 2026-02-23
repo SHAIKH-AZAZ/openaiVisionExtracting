@@ -1,180 +1,2153 @@
 {
-  "footings": [
+  "floor_schedule": [
     {
-      "footing_id": "1",
-      "column_id": "C1",
-      "size": {
-        "width": null,
-        "depth": null,
-        "length": null
-      },
-      "reinforcement": {
-        "dia": [],
-        "spacing": []
-      },
-      "nos": null,
-      "mix": null,
-      "steel_grade": null
+      "floor_name": "8TH FLOOR COLUMN",
+      "columns": [
+        {
+          "column_id": "C1",
+          "size": {
+            "width": 330,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "4-20T",
+              "12-16T"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "15 + 10 FS + 15 @ 75 C/C",
+              "4 SETS + 1 LINK"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C2",
+          "size": {
+            "width": 300,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "4-20T",
+              "8-16T"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "12 + 8 FS + 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C2A",
+          "size": {
+            "width": 350,
+            "length": 970
+          },
+          "reinforcement": {
+            "main_bars": [
+              "4-20T",
+              "10-16T"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "12 + 8 FS + 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C3",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-16T"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "12 + 7 FS + 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C4",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-16T"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "12 + 7 FS + 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C5",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-16T"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C6",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "4-20T"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C7",
+          "size": {
+            "width": 230,
+            "length": 1075
+          },
+          "reinforcement": {
+            "main_bars": [
+              "4-20T"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "15 + 10 FS + 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C8",
+          "size": {
+            "width": 230,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "4-20T"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "15 + 10 FS + 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C9",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "13-20T"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "15 + 10 FS + 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C10",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20T"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "13-20 FS + 15 @ 75 C/C",
+              "3 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C11",
+          "size": {
+            "width": 230,
+            "length": 1220
+          },
+          "reinforcement": {
+            "main_bars": [
+              "4-20T"
+            ],
+            "links": [
+              "12-18 TOR",
+              "2 SETS + 4 LINES"
+            ]
+          },
+          "mix": "M25"
+        }
+      ]
     },
     {
-      "footing_id": "2",
-      "column_id": "C2",
-      "size": {
-        "width": null,
-        "depth": null,
-        "length": null
-      },
-      "reinforcement": {
-        "dia": [],
-        "spacing": []
-      },
-      "nos": null,
-      "mix": null,
-      "steel_grade": null
+      "floor_name": "7TH FLOOR COLUMN",
+      "columns": [
+        {
+          "column_id": "C1",
+          "size": {
+            "width": 330,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "4-20T",
+              "12-16T"
+            ],
+            "links": [
+              "8-20 TOR",
+              "4-16 TOR",
+              "10 TOR 15 @ 75 C/C",
+              "15 + 10 FS + 15 @ 75 C/C",
+              "4 SETS + 1 LINK"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C2",
+          "size": {
+            "width": 300,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "5-20 TOR"
+            ],
+            "links": [
+              "6-18 TOR",
+              "10 TOR 15 @ 75 C/C",
+              "12 + 8 FS + 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C2A",
+          "size": {
+            "width": 350,
+            "length": 970
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "8-18 TOR",
+              "10 TOR 12 @ 75 C/C",
+              "12 + 8 FS + 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C3",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-16 TOR"
+            ],
+            "links": [
+              "6-18 TOR",
+              "10 TOR 12 @ 75 C/C",
+              "12 + 7 FS + 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C4",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-16 TOR"
+            ],
+            "links": [
+              "6-18 TOR",
+              "10 TOR 12 @ 75 C/C",
+              "12 + 7 FS + 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C5",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-16 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C6",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "4-20 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C7",
+          "size": {
+            "width": 230,
+            "length": 1075
+          },
+          "reinforcement": {
+            "main_bars": [
+              "4-20 TOR"
+            ],
+            "links": [
+              "8-20 TOR",
+              "10 TOR 15 @ 75 C/C",
+              "15 + 10 FS + 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C8",
+          "size": {
+            "width": 230,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "4-20 TOR"
+            ],
+            "links": [
+              "8-20 TOR",
+              "10 TOR 15 @ 75 C/C",
+              "15 + 10 FS + 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C9",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "13-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "15 + 10 FS + 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C10",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "13-20 FS + 15 @ 75 C/C",
+              "3 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C11",
+          "size": {
+            "width": 230,
+            "length": 1220
+          },
+          "reinforcement": {
+            "main_bars": [
+              "4-20 TOR"
+            ],
+            "links": [
+              "12-18 TOR",
+              "2 SETS + 4 LINES"
+            ]
+          },
+          "mix": "M25"
+        }
+      ]
     },
     {
-      "footing_id": "3",
-      "column_id": "C3",
-      "size": {
-        "width": null,
-        "depth": null,
-        "length": null
-      },
-      "reinforcement": {
-        "dia": [],
-        "spacing": []
-      },
-      "nos": null,
-      "mix": null,
-      "steel_grade": null
+      "floor_name": "6TH FLOOR COLUMN",
+      "columns": [
+        {
+          "column_id": "C1",
+          "size": {
+            "width": 330,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "8-20 TOR",
+              "16-16 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "15 + 10 FS + 75 C/C",
+              "4 SETS + 1 LINK"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C2",
+          "size": {
+            "width": 300,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "5-20 TOR"
+            ],
+            "links": [
+              "5-20 TOR",
+              "10 TOR 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C2A",
+          "size": {
+            "width": 350,
+            "length": 970
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "8-20 TOR",
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C3",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-20 TOR"
+            ],
+            "links": [
+              "8-20 TOR",
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C4",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-20 TOR"
+            ],
+            "links": [
+              "8-20 TOR",
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C5",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C6",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C7",
+          "size": {
+            "width": 230,
+            "length": 1075
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "15 + 10 FS + 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C8",
+          "size": {
+            "width": 230,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "8-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "15 + 10 FS + 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C9",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-25 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "15 + 10 FS + 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C10",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-25 TOR"
+            ],
+            "links": [
+              "6-20 TOR",
+              "10 TOR 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C11",
+          "size": {
+            "width": 230,
+            "length": 1220
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "12-18 TOR",
+              "2 SETS + 4 LINES"
+            ]
+          },
+          "mix": "M25"
+        }
+      ]
     },
     {
-      "footing_id": "4",
-      "column_id": "C4",
-      "size": {
-        "width": null,
-        "depth": null,
-        "length": null
-      },
-      "reinforcement": {
-        "dia": [],
-        "spacing": []
-      },
-      "nos": null,
-      "mix": null,
-      "steel_grade": null
+      "floor_name": "5TH FLOOR COLUMN",
+      "columns": [
+        {
+          "column_id": "C1",
+          "size": {
+            "width": 330,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR",
+              "10-20 TOR"
+            ],
+            "links": [
+              "8-16 TOR",
+              "10 TOR 15 @ 75 C/C",
+              "4 SETS + 1 LINK"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C2",
+          "size": {
+            "width": 300,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR",
+              "12-20 TOR"
+            ],
+            "links": [
+              "8-18 TOR",
+              "10 TOR 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C2A",
+          "size": {
+            "width": 350,
+            "length": 970
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR",
+              "12-20 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C3",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-20 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C4",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-20 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C5",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C6",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C7",
+          "size": {
+            "width": 230,
+            "length": 1075
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C8",
+          "size": {
+            "width": 230,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C9",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "18-25 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C10",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "18-25 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C11",
+          "size": {
+            "width": 230,
+            "length": 1220
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "12-18 TOR",
+              "2 SETS + 4 LINES"
+            ]
+          },
+          "mix": "M25"
+        }
+      ]
     },
     {
-      "footing_id": "5",
-      "column_id": "C5",
-      "size": {
-        "width": null,
-        "depth": null,
-        "length": null
-      },
-      "reinforcement": {
-        "dia": [],
-        "spacing": []
-      },
-      "nos": null,
-      "mix": null,
-      "steel_grade": null
+      "floor_name": "4TH FLOOR COLUMN",
+      "columns": [
+        {
+          "column_id": "C1",
+          "size": {
+            "width": 330,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "10-20 TOR"
+            ],
+            "links": [
+              "8-16 TOR",
+              "10 TOR 15 @ 75 C/C",
+              "4 SETS + 1 LINK"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C2",
+          "size": {
+            "width": 300,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "12-20 TOR"
+            ],
+            "links": [
+              "8-18 TOR",
+              "10 TOR 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C2A",
+          "size": {
+            "width": 350,
+            "length": 970
+          },
+          "reinforcement": {
+            "main_bars": [
+              "12-20 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C3",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-20 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C4",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-20 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C5",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "18-20 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C6",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "18-20 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C7",
+          "size": {
+            "width": 230,
+            "length": 1075
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C8",
+          "size": {
+            "width": 230,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C9",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "17-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C10",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-25 TOR"
+            ],
+            "links": [
+              "6-20 TOR",
+              "10 TOR 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C11",
+          "size": {
+            "width": 230,
+            "length": 1220
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "12-18 TOR",
+              "2 SETS + 4 LINES"
+            ]
+          },
+          "mix": "M25"
+        }
+      ]
     },
     {
-      "footing_id": "6",
-      "column_id": "C6",
-      "size": {
-        "width": null,
-        "depth": null,
-        "length": null
-      },
-      "reinforcement": {
-        "dia": [],
-        "spacing": []
-      },
-      "nos": null,
-      "mix": null,
-      "steel_grade": null
+      "floor_name": "3RD FLOOR COLUMN",
+      "columns": [
+        {
+          "column_id": "C1",
+          "size": {
+            "width": 330,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR",
+              "10-20 TOR"
+            ],
+            "links": [
+              "8-16 TOR",
+              "10 TOR 15 @ 75 C/C",
+              "4 SETS + 1 LINK"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C2",
+          "size": {
+            "width": 300,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR",
+              "12-20 TOR"
+            ],
+            "links": [
+              "8-18 TOR",
+              "10 TOR 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C2A",
+          "size": {
+            "width": 350,
+            "length": 970
+          },
+          "reinforcement": {
+            "main_bars": [
+              "8-20 TOR",
+              "12-20 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C3",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C4",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C5",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C6",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C7",
+          "size": {
+            "width": 230,
+            "length": 1075
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C8",
+          "size": {
+            "width": 230,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "8-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C9",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "17-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C10",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "24-25 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C11",
+          "size": {
+            "width": 230,
+            "length": 1220
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "12-18 TOR",
+              "2 SETS + 4 LINES"
+            ]
+          },
+          "mix": "M25"
+        }
+      ]
     },
     {
-      "footing_id": "7",
-      "column_id": "C7",
-      "size": {
-        "width": null,
-        "depth": null,
-        "length": null
-      },
-      "reinforcement": {
-        "dia": [],
-        "spacing": []
-      },
-      "nos": null,
-      "mix": null,
-      "steel_grade": null
+      "floor_name": "2ND FLOOR COLUMN",
+      "columns": [
+        {
+          "column_id": "C1",
+          "size": {
+            "width": 330,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "8 TOR 15 @ 75 C/C",
+              "4 SETS + 1 LINK"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C2",
+          "size": {
+            "width": 300,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-20 TOR"
+            ],
+            "links": [
+              "8 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C2A",
+          "size": {
+            "width": 350,
+            "length": 970
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-23 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C3",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "4-25 TOR",
+              "10-20 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C4",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "4-25 TOR",
+              "10-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C5",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C6",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C7",
+          "size": {
+            "width": 230,
+            "length": 1075
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-25 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C8",
+          "size": {
+            "width": 230,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-25 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C9",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "19-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C10",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "19-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M25"
+        },
+        {
+          "column_id": "C11",
+          "size": {
+            "width": 230,
+            "length": 1220
+          },
+          "reinforcement": {
+            "main_bars": [
+              "6-20 TOR"
+            ],
+            "links": [
+              "12-18 TOR",
+              "2 SETS + 4 LINES"
+            ]
+          },
+          "mix": "M25"
+        }
+      ]
     },
     {
-      "footing_id": "8",
-      "column_id": "C8",
-      "size": {
-        "width": null,
-        "depth": null,
-        "length": null
-      },
-      "reinforcement": {
-        "dia": [],
-        "spacing": []
-      },
-      "nos": null,
-      "mix": null,
-      "steel_grade": null
+      "floor_name": "1ST FLOOR COLUMN",
+      "columns": [
+        {
+          "column_id": "C1",
+          "size": {
+            "width": 330,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "8 TOR 15 @ 75 C/C",
+              "4 SETS + 1 LINK"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C2",
+          "size": {
+            "width": 300,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-20 TOR"
+            ],
+            "links": [
+              "8 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C2A",
+          "size": {
+            "width": 350,
+            "length": 970
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-23 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C3",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "4-25 TOR",
+              "10-20 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C4",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C5",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "18-25 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C6",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C7",
+          "size": {
+            "width": 230,
+            "length": 1075
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C8",
+          "size": {
+            "width": 230,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C9",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "27-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C10",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "24-25 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C11",
+          "size": {
+            "width": 230,
+            "length": 1220
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "12-18 TOR",
+              "2 SETS + 4 LINES"
+            ]
+          },
+          "mix": "M30"
+        }
+      ]
     },
     {
-      "footing_id": "9",
-      "column_id": "C9",
-      "size": {
-        "width": null,
-        "depth": null,
-        "length": null
-      },
-      "reinforcement": {
-        "dia": [],
-        "spacing": []
-      },
-      "nos": null,
-      "mix": null,
-      "steel_grade": null
+      "floor_name": "GROUND FLOOR COLUMN",
+      "columns": [
+        {
+          "column_id": "C1",
+          "size": {
+            "width": 330,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "10-20 TOR",
+              "16-20 TOR"
+            ],
+            "links": [
+              "8-16 TOR",
+              "10 TOR 15 @ 75 C/C",
+              "4 SETS + 1 LINK"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C2",
+          "size": {
+            "width": 300,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "12-20 TOR"
+            ],
+            "links": [
+              "8-18 TOR",
+              "10 TOR 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C2A",
+          "size": {
+            "width": 350,
+            "length": 970
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-20 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C3",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-20 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C4",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C5",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "18-25 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C6",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C7",
+          "size": {
+            "width": 230,
+            "length": 1075
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C8",
+          "size": {
+            "width": 230,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C9",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "18-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C10",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C11",
+          "size": {
+            "width": 230,
+            "length": 1220
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "12-18 TOR",
+              "2 SETS + 4 LINES"
+            ]
+          },
+          "mix": "M30"
+        }
+      ]
     },
     {
-      "footing_id": "10",
-      "column_id": "C10",
-      "size": {
-        "width": null,
-        "depth": null,
-        "length": null
-      },
-      "reinforcement": {
-        "dia": [],
-        "spacing": []
-      },
-      "nos": null,
-      "mix": null,
-      "steel_grade": null
-    },
-    {
-      "footing_id": "11",
-      "column_id": "C11",
-      "size": {
-        "width": null,
-        "depth": null,
-        "length": null
-      },
-      "reinforcement": {
-        "dia": [],
-        "spacing": []
-      },
-      "nos": null,
-      "mix": null,
-      "steel_grade": null
+      "floor_name": "BASE FLOOR COLUMN",
+      "columns": [
+        {
+          "column_id": "C1",
+          "size": {
+            "width": 330,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "8 TOR 15 @ 75 C/C",
+              "4 SETS + 1 LINK"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C2",
+          "size": {
+            "width": 300,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-20 TOR"
+            ],
+            "links": [
+              "8 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C2A",
+          "size": {
+            "width": 350,
+            "length": 970
+          },
+          "reinforcement": {
+            "main_bars": [
+              "14-23 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C3",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "10 TOR 12 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C4",
+          "size": {
+            "width": 350,
+            "length": 850
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "4 SETS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C5",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "18-25 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C6",
+          "size": {
+            "width": 230,
+            "length": 1330
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "8 TOR @ 125 C/C",
+              "3 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C7",
+          "size": {
+            "width": 230,
+            "length": 1075
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C8",
+          "size": {
+            "width": 230,
+            "length": 1100
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "2 SETS + 3 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C9",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "24-25 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C10",
+          "size": {
+            "width": "'L' SHAPE",
+            "length": null
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "10 TOR 15 @ 75 C/C",
+              "3 SETS + 4 LINKS"
+            ]
+          },
+          "mix": "M30"
+        },
+        {
+          "column_id": "C11",
+          "size": {
+            "width": 230,
+            "length": 1220
+          },
+          "reinforcement": {
+            "main_bars": [
+              "16-20 TOR"
+            ],
+            "links": [
+              "12-18 TOR",
+              "2 SETS + 4 LINES"
+            ]
+          },
+          "mix": "M30"
+        }
+      ]
     }
   ]
 }

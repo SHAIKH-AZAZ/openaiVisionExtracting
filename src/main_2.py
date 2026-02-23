@@ -61,6 +61,14 @@ def normalize_reinforcement(reinf_list):
     return cleaned
 
 
+def has_footings(parsed):
+    return isinstance(parsed, dict) and isinstance(parsed.get("footings"), list) and len(parsed["footings"]) > 0
+
+
+def has_floor_schedule(parsed):
+    return isinstance(parsed, dict) and isinstance(parsed.get("floor_schedule"), list) and len(parsed["floor_schedule"]) > 0
+
+
 # ================================
 # Clean Footing
 # ================================
@@ -107,7 +115,7 @@ def extract_with_fallback(image_path, prompt):
     try:
         parsed = json.loads(result)
 
-        if parsed.get("footings"):
+        if has_footings(parsed) or has_floor_schedule(parsed):
             print("✅ Extracted using full image")
             return parsed
 
@@ -124,7 +132,7 @@ def extract_with_fallback(image_path, prompt):
     try:
         parsed = json.loads(result)
 
-        if parsed.get("footings"):
+        if has_footings(parsed) or has_floor_schedule(parsed):
             print("✅ Extracted using cropped image")
             return parsed
 
@@ -149,16 +157,29 @@ def process_pdf(pdf_path):
 
     prompt = load_prompt()
     all_footings = []
+    all_floor_schedule = []
 
     for img_path in tqdm(image_paths):
 
         parsed = extract_with_fallback(img_path, prompt)
 
-        if "footings" in parsed:
+        if isinstance(parsed.get("footings"), list):
             for f in parsed["footings"]:
                 all_footings.append(clean_footing(f))
 
-    output_data = {"footings": all_footings}
+        if isinstance(parsed.get("floor_schedule"), list):
+            all_floor_schedule.extend(parsed["floor_schedule"])
+
+    output_data = {}
+
+    if all_floor_schedule:
+        output_data["floor_schedule"] = all_floor_schedule
+
+    if all_footings:
+        output_data["footings"] = all_footings
+
+    if not output_data:
+        output_data = {"footings": []}
 
     output_file = os.path.join(file_output_folder, f"{file_name}.json")
 
